@@ -7,7 +7,7 @@ Gaziantep, Türkiye. Live at <https://itqaan.sgi.ngo>.
 - Arabic (default, right-to-left): `/`
 - English (left-to-right): `/en/`
 
-Built with Astro 5 as a static site, styled with Tailwind 4, with no client framework:
+Built with Astro 7 as a static site, styled with Tailwind 4, with no client framework:
 a few small inline scripts (scroll reveals, the photo viewer) and SGI's donate embed.
 Hosted on Cloudflare (Workers Builds), which builds and deploys every push to `main`.
 

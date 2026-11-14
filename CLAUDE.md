@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Static Astro 5 + Tailwind 4 landing page for Itqaan Foundation, deployed to
+Static Astro 7 + Tailwind 4 landing page for Itqaan Foundation, deployed to
 Cloudflare Workers Builds from `main` (every branch also gets a build check on GitHub). See README.md for layout and commands.
 
 ## Scope
@@ -75,3 +75,6 @@ strips the types from `src/config/donate.ts` on import). Run it before committin
   is static and needs no server code.
 - Workers Builds runs `npm run build`, then `npx wrangler deploy` on `main` and
   `npx wrangler versions upload` (a non-live preview version) on other branches.
+- `.nvmrc` pins Node 24 for that build: Astro 7 refuses to run below Node 22.23.4.
+- `compressHTML: true` in `astro.config.mjs` is deliberate. Astro 7's default (`'jsx'`)
+  drops the space between inline elements on separate lines and glues the copy together.
